@@ -1,0 +1,17 @@
+name: unitcostlab-brand-counterfeit-channel-leak
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Brand MAP Leak & Unauthorized Seller Audit | UnitCostLab"
+  description: "Amazon × Walmart × eBay × Google Shopping × 1688 MAP & counterfeit leak audit — $0.50/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/brand-counterfeit-channel-leak

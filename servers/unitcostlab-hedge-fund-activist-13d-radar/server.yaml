@@ -1,0 +1,17 @@
+name: unitcostlab-hedge-fund-activist-13d-radar
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Activist 13D & Congress Trades Convergence Radar | UnitCostLab"
+  description: "SEC 13D × Congress STOCK Act × Form 4 insider smart-money convergence — $0.75/call ($0 on errors)."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/hedge-fund-activist-13d-radar

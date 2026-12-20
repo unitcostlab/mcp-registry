@@ -1,0 +1,17 @@
+name: unitcostlab-us-str-vs-ltr-property-underwrite
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "US Property STR Vs LTR Cash-Flow Underwriting | UnitCostLab"
+  description: "Zillow × Airbnb × Booking cash-flow & break-even occupancy underwriting — $0.75/call ($0 on errors)."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/us-str-vs-ltr-property-underwrite

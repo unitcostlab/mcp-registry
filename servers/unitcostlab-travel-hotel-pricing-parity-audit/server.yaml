@@ -1,0 +1,17 @@
+name: unitcostlab-travel-hotel-pricing-parity-audit
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Hotel & STR Cross-OTA Pricing Parity Audit | UnitCostLab"
+  description: "Google Hotels × Booking × Airbnb live nightly parity & hidden complaint audit — $0.35/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/travel-hotel-pricing-parity-audit

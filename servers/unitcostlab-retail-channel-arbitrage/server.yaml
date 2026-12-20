@@ -1,0 +1,17 @@
+name: unitcostlab-retail-channel-arbitrage
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "US Retail Arbitrage & Sourcing By UPC Or Model | UnitCostLab"
+  description: "Compare Amazon, Walmart and Google Shopping unit prices and a 1688 sourcing ceiling ($0.20/call)."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/retail-channel-arbitrage

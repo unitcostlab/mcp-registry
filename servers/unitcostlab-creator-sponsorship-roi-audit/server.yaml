@@ -1,0 +1,17 @@
+name: unitcostlab-creator-sponsorship-roi-audit
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Creator Sponsorship Fraud & Fair-CPM Audit | UnitCostLab"
+  description: "TikTok view dispersion, reach & Shop sales fair-CPM audit — $0.40/call ($0 on errors)."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/creator-sponsorship-roi-audit

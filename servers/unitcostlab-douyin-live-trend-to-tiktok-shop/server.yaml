@@ -1,0 +1,17 @@
+name: unitcostlab-douyin-live-trend-to-tiktok-shop
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Douyin Live To TikTok Shop Arbitrage Scanner | UnitCostLab"
+  description: "Douyin Live SKUs × 1688 FOB × Google Trends × TikTok Shop arbitrage audit — $0.55/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/douyin-live-trend-to-tiktok-shop

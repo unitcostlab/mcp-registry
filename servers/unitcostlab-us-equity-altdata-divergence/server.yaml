@@ -1,0 +1,17 @@
+name: unitcostlab-us-equity-altdata-divergence
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "US Equity Wall Street Vs Alt-Data Divergence Radar | UnitCostLab"
+  description: "Wall Street ratings vs Form 4 insiders, traffic, hiring & sentiment — $0.99/call ($0 on errors)."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/us-equity-altdata-divergence

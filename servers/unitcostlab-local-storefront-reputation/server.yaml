@@ -1,0 +1,17 @@
+name: unitcostlab-local-storefront-reputation
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Google Maps & Yelp Local Storefront Reputation and Hours | UnitCostLab"
+  description: "Check low-star review spikes, owner replies and optional holiday hours ($0.15/call)."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/local-storefront-reputation

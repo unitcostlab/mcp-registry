@@ -1,0 +1,17 @@
+name: unitcostlab-competitor-ad-and-landing-intel
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Competitor Live Ad Spy (Meta/Google/TikTok) & Landing QA | UnitCostLab"
+  description: "Pull live Meta/Google/TikTok ads, rank hooks & verify landing-page offer drift ($0.20/call)."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/competitor-ad-and-landing-intel

@@ -1,0 +1,17 @@
+name: unitcostlab-collectible-live-market-bid
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Collectible Live EBay Sold Comps & Max Safe Bid | UnitCostLab"
+  description: "Filter live eBay accepted-offer comps by grade/noise & compute max safe bid ($0.15/call)."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/collectible-live-market-bid

@@ -1,0 +1,17 @@
+name: unitcostlab-us-statute-industry-compliance-brief
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "US Statute & Live Recall Compliance Brief | UnitCostLab"
+  description: "Vaquill US statutes × Exa regulatory search × CPSC/openFDA recalls — $0.55/call ($0 on err)."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/us-statute-industry-compliance-brief

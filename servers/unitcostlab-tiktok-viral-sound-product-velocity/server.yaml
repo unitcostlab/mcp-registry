@@ -1,0 +1,17 @@
+name: unitcostlab-tiktok-viral-sound-product-velocity
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "TikTok Viral Hashtag & Product Velocity Tracker | UnitCostLab"
+  description: "TikTok hashtag posts × trending boards × Google Trends spillover velocity — $0.40/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/tiktok-viral-sound-product-velocity

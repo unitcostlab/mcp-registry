@@ -1,0 +1,17 @@
+name: unitcostlab-agency-vendor-credibility-audit
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "B2B Agency & Outsourcing Vendor Credibility Audit | UnitCostLab"
+  description: "Clutch × Trustpilot × Ahrefs × RDAP agency credibility audit — $0.50/call ($0 on err)."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/agency-vendor-credibility-audit

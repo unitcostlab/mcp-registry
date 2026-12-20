@@ -1,0 +1,17 @@
+name: unitcostlab-cre-retail-site-selection-score
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Commercial Retail Site Selection Underwriter | UnitCostLab"
+  description: "Crexi × Census × Zillow commercial retail site score & lease breakeven — $0.85/call ($0 on err)."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/cre-retail-site-selection-score

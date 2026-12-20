@@ -1,0 +1,17 @@
+name: unitcostlab-enterprise-cyber-supplychain-exposure
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Enterprise Tech-Stack CVE & Cyber Exposure | UnitCostLab"
+  description: "DataForSEO tech × Strale SSL/DNS × OSV.dev enterprise cyber exposure audit — $0.55/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/enterprise-cyber-supplychain-exposure

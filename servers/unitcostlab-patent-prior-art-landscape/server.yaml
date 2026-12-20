@@ -1,0 +1,17 @@
+name: unitcostlab-patent-prior-art-landscape
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Patent Prior Art & Academic Overlap | UnitCostLab"
+  description: "Find patent publications, claim term hits and related academic DOIs ($0.20/call)."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/patent-prior-art-landscape

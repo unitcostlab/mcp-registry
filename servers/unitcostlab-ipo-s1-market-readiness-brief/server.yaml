@@ -1,0 +1,17 @@
+name: unitcostlab-ipo-s1-market-readiness-brief
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Pre-IPO S-1 Vs Live Market Reality Audit | UnitCostLab"
+  description: "StockAnalysis IPO × SEC S-1 × SimilarWeb × G2/Indeed IPO audit — $0.85/call ($0 on err)."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/ipo-s1-market-readiness-brief

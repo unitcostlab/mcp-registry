@@ -1,0 +1,17 @@
+name: unitcostlab-youtube-sponsored-ad-saturation
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "YouTube Sponsor Saturation & Conversion Audit | UnitCostLab"
+  description: "YouTube search × live transcripts × comments sponsor fatigue & buyer-intent audit — $0.45/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/youtube-sponsored-ad-saturation

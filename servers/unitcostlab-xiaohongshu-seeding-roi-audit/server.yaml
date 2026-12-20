@@ -1,0 +1,17 @@
+name: unitcostlab-xiaohongshu-seeding-roi-audit
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Xiaohongshu Seeding ROI & Taobao Price Audit | UnitCostLab"
+  description: "Xiaohongshu notes × store SKU & reviews × Taobao price-band ROI audit — $0.45/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/xiaohongshu-seeding-roi-audit

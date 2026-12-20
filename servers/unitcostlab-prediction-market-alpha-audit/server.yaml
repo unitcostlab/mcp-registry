@@ -1,0 +1,17 @@
+name: unitcostlab-prediction-market-alpha-audit
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Prediction Market Arbitrage & Rule Risk Audit | UnitCostLab"
+  description: "Polymarket × Kalshi spread, smart money & UMA rule-trap audit — $0.50/call ($0 on errors)."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/prediction-market-alpha-audit

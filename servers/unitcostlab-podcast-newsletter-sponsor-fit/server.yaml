@@ -1,0 +1,17 @@
+name: unitcostlab-podcast-newsletter-sponsor-fit
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Podcast & Newsletter Sponsor Fit Audit | UnitCostLab"
+  description: "ScrapeCreators × transcripts × Exa × SimilarWeb podcast/newsletter sponsor fit — $0.40/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/podcast-newsletter-sponsor-fit

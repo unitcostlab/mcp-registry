@@ -1,0 +1,17 @@
+name: unitcostlab-cn-to-global-product-arbitrage
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "China Viral To Global Retail Arbitrage Radar | UnitCostLab"
+  description: "Xiaohongshu × Douyin × 1688 vs overseas retail arbitrage multiple — $0.50/call ($0 on errors)."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/cn-to-global-product-arbitrage

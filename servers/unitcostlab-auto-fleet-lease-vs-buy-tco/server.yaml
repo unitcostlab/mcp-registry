@@ -1,0 +1,17 @@
+name: unitcostlab-auto-fleet-lease-vs-buy-tco
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "US Auto Lease Vs Buy 36-Month TCO Underwriter | UnitCostLab"
+  description: "CARFAX × Edmunds × Cars.com × AAA fuel/EV × NHTSA 36-month lease vs buy TCO — $0.40/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/auto-fleet-lease-vs-buy-tco

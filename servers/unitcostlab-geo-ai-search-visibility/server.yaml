@@ -1,0 +1,17 @@
+name: unitcostlab-geo-ai-search-visibility
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Live GEO / AI Search Visibility (Google AIO & ChatGPT) | UnitCostLab"
+  description: "Measure Google organic, AI Overview & ChatGPT brand citations + robots.txt audit ($0.25/call)."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/geo-ai-search-visibility

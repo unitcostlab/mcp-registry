@@ -1,0 +1,17 @@
+name: unitcostlab-saas-category-switching-matrix
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "SaaS Category Churn & Switching Matrix | UnitCostLab"
+  description: "G2 catalog & alternatives × Capterra reviews × Reddit switching threads matrix — $0.55/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/saas-category-switching-matrix

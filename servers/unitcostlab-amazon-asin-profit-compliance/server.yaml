@@ -1,0 +1,17 @@
+name: unitcostlab-amazon-asin-profit-compliance
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Amazon ASIN Live Profit, FBA Cliff & Compliance Audit | UnitCostLab"
+  description: "Fuse live Amazon ASIN offers, 2026 FBA cliffs, US tariffs & compliance into max FOB ($0.20/call)."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/amazon-asin-profit-compliance

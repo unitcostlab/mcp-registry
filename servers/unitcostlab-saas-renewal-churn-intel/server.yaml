@@ -1,0 +1,17 @@
+name: unitcostlab-saas-renewal-churn-intel
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "SaaS Churn Risk & Renewal Leverage | UnitCostLab"
+  description: "Check G2, vendor pricing, traffic and service signals before SaaS renewal ($0.25/call)."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/saas-renewal-churn-intel

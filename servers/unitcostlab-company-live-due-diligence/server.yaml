@@ -1,0 +1,17 @@
+name: unitcostlab-company-live-due-diligence
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Company & Supplier Live Due Diligence (LinkedIn + Traffic + Sanctions) | UnitCostLab"
+  description: "Verify a company via live LinkedIn, Similarweb, Tendata customs, RDAP & sanctions ($0.25/call)."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/company-live-due-diligence

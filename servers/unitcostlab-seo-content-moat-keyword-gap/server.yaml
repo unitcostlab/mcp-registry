@@ -1,0 +1,17 @@
+name: unitcostlab-seo-content-moat-keyword-gap
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "AI-Resistant SEO Keyword Gap Blueprint | UnitCostLab"
+  description: "Ahrefs Keywords × Domain Rating × Google AI Overview × Trends SEO gap audit — $0.55/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/seo-content-moat-keyword-gap

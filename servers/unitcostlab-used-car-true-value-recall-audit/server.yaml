@@ -1,0 +1,17 @@
+name: unitcostlab-used-car-true-value-recall-audit
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Used Car True Value & NHTSA Recall Audit | UnitCostLab"
+  description: "CARFAX × Edmunds × NHTSA VIN valuation, history & safety recall audit — $0.40/call ($0 on errors)."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/used-car-true-value-recall-audit

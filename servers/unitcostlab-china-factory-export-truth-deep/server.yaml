@@ -1,0 +1,17 @@
+name: unitcostlab-china-factory-export-truth-deep
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "China Factory Customs, 1688 & UFLPA Truth Pack | UnitCostLab"
+  description: "Tendata customs × 1688 wholesale × LinkedIn × USCC × UFLPA/OFAC factory audit — $0.85/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/china-factory-export-truth-deep

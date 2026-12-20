@@ -1,0 +1,17 @@
+name: unitcostlab-us-neighborhood-relocation-cost-index
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "US Neighborhood Relocation Cost & Livability Audit | UnitCostLab"
+  description: "Zillow × Homes.com × Census × AAA Gas × IQAir US relocation cost index — $0.50/call ($0 on errors)."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/us-neighborhood-relocation-cost-index
