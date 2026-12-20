@@ -10,7 +10,7 @@ meta:
     - live-data
 about:
   title: "Startup Breakout & VC Diligence Pack | UnitCostLab"
-  description: "Vela Breakout × Y Combinator × Wellfound × Fundable VC diligence pack — $0.75/call ($0 on errors)."
+  description: "Breakout signals × Y Combinator × Wellfound × Fundable VC diligence — $0.75/call ($0 on errors)."
   icon: https://avatars.githubusercontent.com/u/185698102?v=4
 remote:
   transport_type: streamable-http

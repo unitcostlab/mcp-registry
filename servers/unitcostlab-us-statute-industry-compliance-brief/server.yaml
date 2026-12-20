@@ -10,7 +10,7 @@ meta:
     - live-data
 about:
   title: "US Statute & Live Recall Compliance Brief | UnitCostLab"
-  description: "Vaquill US statutes × Exa regulatory search × CPSC/openFDA recalls — $0.55/call ($0 on err)."
+  description: "US statutes × Exa regulatory search × CPSC/openFDA recalls — $0.55/call ($0 on errors)."
   icon: https://avatars.githubusercontent.com/u/185698102?v=4
 remote:
   transport_type: streamable-http

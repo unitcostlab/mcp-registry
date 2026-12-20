@@ -10,7 +10,7 @@ meta:
     - live-data
 about:
   title: "DeFi Real Yield Vs Emission Dilution Audit | UnitCostLab"
-  description: "Surf × DefiLlama × X mindshare DeFi real yield & FDV unlock audit — $0.45/call ($0 on err)."
+  description: "Audit DeFi protocol real revenue yield vs FDV unlock dilution & X mindshare ($0.45/call)."
   icon: https://avatars.githubusercontent.com/u/185698102?v=4
 remote:
   transport_type: streamable-http

@@ -10,7 +10,7 @@ meta:
     - live-data
 about:
   title: "Multi-Model AI Brand Share-of-Voice Benchmark | UnitCostLab"
-  description: "ChatGPT × Gemini × Google AI × Bing AI live brand SOV benchmark — $0.60/call ($0 on err)."
+  description: "Benchmark brand Share-of-Voice across ChatGPT, Gemini, Google AI & Bing AI ($0.60/call)."
   icon: https://avatars.githubusercontent.com/u/185698102?v=4
 remote:
   transport_type: streamable-http
