@@ -10,7 +10,7 @@ meta:
     - live-data
 about:
   title: "B2B Org Mail-Pattern & Reachability Pack | UnitCostLab"
-  description: "Hunter.io × Apollo × LinkedPulse × Fundable × DNS B2B reachability audit — $0.65/call ($0 err)."
+  description: "Hunter.io, Apollo and DNS reachability with optional activity or funding checks — $0.65/call."
   icon: https://avatars.githubusercontent.com/u/185698102?v=4
 remote:
   transport_type: streamable-http
