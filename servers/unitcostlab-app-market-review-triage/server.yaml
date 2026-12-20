@@ -1,0 +1,19 @@
+name: unitcostlab-app-market-review-triage
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: tools
+  tags:
+    - app-store
+    - android
+    - reviews
+    - remote
+    - unitcostlab
+about:
+  title: "UnitCostLab: App Release Review Triage By Region and Platform"
+  description: "Triage release-specific reviews, optionally verify iOS versions with Apple, or check a rollout with App Store Connect exports and concurrent crashed-session counts. Reviews alone never authorize expansion."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/app-market-review-triage

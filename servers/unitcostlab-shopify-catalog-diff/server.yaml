@@ -1,0 +1,21 @@
+name: unitcostlab-shopify-catalog-diff
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: tools
+  tags:
+    - shopify-diff
+    - shopify-products-json
+    - competitor-monitoring
+    - price-tracking
+    - price-drop-detector
+    - remote
+    - unitcostlab
+about:
+  title: "UnitCostLab: Shopify Store Catalog Price, Promo & Stockout Diff API"
+  description: "Diff authorized Shopify snapshots by product and variant ID within one market and currency. Send arrays, Storefront API data.products or a permitted store_domain for one /products.json page. Compare matched prices with items in stock both times. Track price cuts, compare_at_price promotions, stockouts, restocks and renames. Partial pages suppress unconfirmed additions and removals. Set include_compact_snapshot=true to save the snapshot and context. Use diff_saas_pricing for subscriptions or check_promo_price_compliance for discount rules."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/shopify-catalog-diff

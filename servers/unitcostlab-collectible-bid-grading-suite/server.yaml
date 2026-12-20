@@ -1,0 +1,20 @@
+name: unitcostlab-collectible-bid-grading-suite
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - trading-cards
+    - grading
+    - blind-box
+    - resale
+    - remote
+    - unitcostlab
+about:
+  title: "UnitCostLab: Collectible Net Bids, Grading Hurdles and Box Recovery"
+  description: "Model net bids, grading and resale risk."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/collectible-bid-grading-suite

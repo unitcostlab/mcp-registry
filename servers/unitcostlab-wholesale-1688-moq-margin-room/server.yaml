@@ -1,0 +1,21 @@
+name: unitcostlab-wholesale-1688-moq-margin-room
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - 1688
+    - moq
+    - margin
+    - tiktok
+    - shopee
+    - remote
+    - unitcostlab
+about:
+  title: "UnitCostLab: 1688 MOQ, Purchase Ceiling & Break-Even Sell-Through"
+  description: "Choose a same-SKU order under a landed cash budget and sales cap. Read decision.action, target units and break-even sales after freight, losses, commissions and returns. US quotes use the reverse FOB engine. Supply import costs for other markets."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/wholesale-1688-moq-margin-room

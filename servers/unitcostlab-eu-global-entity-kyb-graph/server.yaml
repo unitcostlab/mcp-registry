@@ -1,0 +1,21 @@
+name: unitcostlab-eu-global-entity-kyb-graph
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: tools
+  tags:
+    - kyb
+    - gleif
+    - vies
+    - vat
+    - sanctions
+    - remote
+    - unitcostlab
+about:
+  title: "UnitCostLab: LEI, EU VAT & Corporate Lineage Screening"
+  description: "Check a payee and claimed direct parent against LEIs, VAT holder, UK history, domain and local sanctions data. Read decision.action for the next verification. A name alone cannot confirm identity. Stale or incomplete sanctions data stops the check."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/eu-global-entity-kyb-graph

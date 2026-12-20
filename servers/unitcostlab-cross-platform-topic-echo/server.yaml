@@ -1,0 +1,21 @@
+name: unitcostlab-cross-platform-topic-echo
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: tools
+  tags:
+    - content-research
+    - social-listening
+    - trend-validation
+    - audience-research
+    - pain-point-discovery
+    - remote
+    - unitcostlab
+about:
+  title: "UnitCostLab: Cross-Platform Topic Echo & Independent Signal Check"
+  description: "Prioritize topics for research across platforms. Excludes reposts and confirmed cross-posting authors. Check independent repetition across UTC dates, require known authors or see how many additional observations are needed. Offline by default. Optional live_social_query for Monid Reddit, YouTube and TikTok or host-authorized sources, live_reddit_query for authorized Reddit. Mentions do not establish sentiment, sales or purchase intent."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/cross-platform-topic-echo

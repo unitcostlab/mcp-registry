@@ -1,0 +1,21 @@
+name: unitcostlab-local-review-inflection
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: tools
+  tags:
+    - ratings
+    - branches
+    - reviews
+    - menu
+    - reputation
+    - remote
+    - unitcostlab
+about:
+  title: "UnitCostLab: Branch Review Drop & Menu Price Check"
+  description: "Prioritize branch visits and chain issues using time-stamped reviews against lifetime and prior-window ratings. Check dated receipts against the applicable menu. Read decision.action and affected branch indexes."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/local-review-inflection

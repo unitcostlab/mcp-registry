@@ -1,0 +1,19 @@
+name: unitcostlab-music-catalog-split-audit
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: tools
+  tags:
+    - isrc
+    - artist
+    - metadata
+    - remote
+    - unitcostlab
+about:
+  title: "UnitCostLab: Music Recording Identity and Artist Page Audit"
+  description: "Reconcile one master, distributor receipts, Spotify JSON or platform listings before artist remapping or redelivery. No audio or live platform verification."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/music-catalog-split-audit

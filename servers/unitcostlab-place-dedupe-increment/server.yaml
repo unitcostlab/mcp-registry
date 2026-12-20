@@ -1,0 +1,19 @@
+name: unitcostlab-place-dedupe-increment
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: tools
+  tags:
+    - places
+    - dedupe
+    - enrichment
+    - remote
+    - unitcostlab
+about:
+  title: "UnitCostLab: Incremental Place Enrichment and Duplicate Review"
+  description: "Check up to 2,000 places by source and ID. Gross estimates assume every row would incur a detail fee. Use procurement for up to 1,000 incoming rows to compare actual field coverage, existing skips, free quota and cash before buying."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/place-dedupe-increment

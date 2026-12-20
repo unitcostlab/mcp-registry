@@ -1,0 +1,21 @@
+name: unitcostlab-job-board-verify
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: tools
+  tags:
+    - job-verification
+    - ghost-jobs
+    - job-scam-check
+    - ats
+    - greenhouse
+    - remote
+    - unitcostlab
+about:
+  title: "UnitCostLab: Job Listing Official ATS & Remote Geo-Limit Verifier"
+  description: "Check a job against Greenhouse, Lever, Ashby, SmartRecruiters, JobPosting JSON-LD or an official snapshot. Resolve posting IDs, competing titles and deadlines. Compare applicant work country or US state with official remote, hybrid, authorization and timezone limits. Returns decision.action, match basis, geographic fit and a public application link when available. Verify employer ownership of the supplied board separately. Partial sources cannot prove absence. For US pay-disclosure rules use check_us_job_posting_compliance."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/job-board-verify

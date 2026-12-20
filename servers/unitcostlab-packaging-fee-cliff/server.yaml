@@ -1,0 +1,21 @@
+name: unitcostlab-packaging-fee-cliff
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - amazon-fba
+    - fba-fee-calculator
+    - packaging-optimization
+    - box-dimensions
+    - ups-surcharges
+    - remote
+    - unitcostlab
+about:
+  title: "UnitCostLab: Amazon FBA, UPS & FedEx Packaging Fee-Cliff Optimizer"
+  description: "Optimize box dimensions to escape 2026 US Amazon FBA size-tier jumps and UPS/FedEx Ground AHS, LPS, and DIM-weight surcharge cliffs. Use when checking whether trimming millimeters off length, width, or height cuts fulfillment fees, calculating bulge tolerance and carton fit, or comparing merchant contract quotes. Returns exact factory_outer_mm targets, acceptance limits, annual net savings, and tooling payback. For China-to-US customs duties and ocean/air freight use calculate_cn_us_landed_cost; for reverse FOB bidding use calculate_max_fob_reverse. Covers non-apparel US FBA and contiguous-US Ground."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/packaging-fee-cliff

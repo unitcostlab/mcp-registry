@@ -1,0 +1,21 @@
+name: unitcostlab-saas-pricing-diff
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: tools
+  tags:
+    - saas-pricing
+    - pricing-diff
+    - saas-renewal
+    - seat-pricing
+    - pricing-monitor
+    - remote
+    - unitcostlab
+about:
+  title: "UnitCostLab: SaaS Pricing Hike, Per-Seat Shift & Shrinkflation Detector"
+  description: "Check SaaS renewals at the same seats, cycle and monthly usage. Compare USD plans, HTML/text or pricing pages for rate changes, flat-to-seat shifts, quota cuts, paywalls and removed tiers. Confirm graduated, per-block or prorated overages to reconcile an invoice. Get the annual delta, discount or seat and usage limits to keep the budget. Reuse compact_current_snapshot as baseline.plans. For Shopify catalogs use diff_shopify_catalog. For physical packs use normalize_unit_prices."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/saas-pricing-diff

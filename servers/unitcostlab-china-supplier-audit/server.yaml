@@ -1,0 +1,21 @@
+name: unitcostlab-china-supplier-audit
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - china-sourcing
+    - hong-kong-supplier
+    - supplier-due-diligence
+    - uflpa-sanctions
+    - ofac-screening
+    - remote
+    - unitcostlab
+about:
+  title: "UnitCostLab: China & HK Supplier Due Diligence, USCC, UFLPA & OFAC Screener"
+  description: "Screen China and Hong Kong factories or trading companies before paying a deposit or issuing a PO. Use when validating an 18-digit GB 32100 USCC checksum, checking factory vs. trading-company scope, screening seller/payee/exporter/factory/owners against DHS UFLPA, OFAC SDN, BIS Entity List, and non-SDN CMIC, checking 50% ownership risk, detecting R13 proxy-export gaps, or verifying GLEIF legal names. Returns risk verdict, sanctions breakdown, and verification gaps. For global non-China vendor email/domain RDAP age or changed wire-payee checks, use check_entity_domain_consistency. Screening only; not legal clearance."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/china-supplier-audit

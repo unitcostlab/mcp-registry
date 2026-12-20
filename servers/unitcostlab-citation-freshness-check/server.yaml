@@ -1,0 +1,21 @@
+name: unitcostlab-citation-freshness-check
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: tools
+  tags:
+    - citations
+    - citation-verification
+    - rag
+    - knowledge-base
+    - link-rot
+    - remote
+    - unitcostlab
+about:
+  title: "UnitCostLab: RAG & Web Citation Link-Rot, Quote & Number Drift Verifier"
+  description: "Prioritize repairs for 1–10 RAG, report or documentation citations. Check public URLs or snapshots for broken destinations, blocked access, changed titles, quotes, exact figures and deprecation notices. Use expected_figures to bind amounts or rates to a nearby label. Optional include_doi_checks compares Crossref and Europe PMC signals for the exact DOI. Returns decision.priority_order and a per-item action. Matching a page does not establish that a claim is true. Set include_live_fetch=false for offline checks."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/citation-freshness-check

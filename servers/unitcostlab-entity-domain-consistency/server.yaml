@@ -1,0 +1,21 @@
+name: unitcostlab-entity-domain-consistency
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: tools
+  tags:
+    - vendor-verification
+    - counterparty-due-diligence
+    - bec-fraud
+    - wire-verification
+    - rdap-domain-age
+    - remote
+    - unitcostlab
+about:
+  title: "UnitCostLab: B2B Vendor Payee, Email Domain, RDAP Age & Sanctions Check"
+  description: "Screen B2B vendor claims and changed payment instructions before a wire. Compare the company, payee, sender, Reply-To domain and website to verified records. Check for business email compromise (BEC), lookalikes, RDAP age, MX/SPF/DMARC issues and possible DHS UFLPA or OFAC SDN matches. Read payment_review.action and evidence gaps. Set require_live_evidence=true to reject incomplete public checks. Use audit_china_supplier for USCC and BIS screening. Never send account numbers. No payment authorization."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/entity-domain-consistency

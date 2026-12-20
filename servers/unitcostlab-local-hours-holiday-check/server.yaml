@@ -1,0 +1,21 @@
+name: unitcostlab-local-hours-holiday-check
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: tools
+  tags:
+    - local-business
+    - store-hours
+    - opening-hours
+    - holidays
+    - public-holidays
+    - remote
+    - unitcostlab
+about:
+  title: "UnitCostLab: Local Business Hours Vs. Map Conflict & Holiday Risk Checker"
+  description: "Plan a visit or dispatch using official hours, LocalBusiness JSON-LD, supplied map hours and optional official calendars for mainland China, UK bank holidays or US federal holidays. Distinguish Chinese holiday periods and makeup workdays. Check split shifts, overnight carry, dated exceptions and local arrival duration. Returns decision.action, remaining minutes, next window, source conflicts and coverage. Supply the venue time zone for DST checks. No live entry guarantee."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/local-hours-holiday-check

@@ -1,0 +1,19 @@
+name: unitcostlab-customs-bol-budget-probe
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - hts
+    - usitc
+    - bill-of-lading
+    - remote
+    - unitcostlab
+about:
+  title: "UnitCostLab: Bill Of Lading Search Scope and Cost Preview"
+  description: "Check saved Tendata count requests against the local HTS candidate, compare subset settlement with peak page holds, and size a fixed-page plan. Manual totals are estimates only. Never buys trade rows."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/customs-bol-budget-probe

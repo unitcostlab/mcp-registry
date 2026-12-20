@@ -1,0 +1,21 @@
+name: unitcostlab-promo-price-compliance
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: tools
+  tags:
+    - eu-omnibus
+    - omnibus-directive
+    - pricing-compliance
+    - strikethrough-pricing
+    - reference-price
+    - remote
+    - unitcostlab
+about:
+  title: "UnitCostLab: EU Omnibus Art. 6a, UK DMCC & US FTC Promo Price Auditor"
+  description: "Check strikethrough discounts, reference prices and progressive markdowns for one seller, SKU and channel. Audit the ad and optional landing_snapshot in one call. Apply EU Omnibus Art. 6a (30-day low, CJEU Aldi Süd C-330/23) or screen former-price evidence under UK DMCC, US FTC Guides and California B&P Code § 17501. Returns release_gate, display or price patches and conditional recheck dates. Use check_ad_landing_drift for stock, shipping and expiry, or diff_shopify_catalog for Shopify competitor changes. Verify legal applicability separately."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/promo-price-compliance

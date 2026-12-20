@@ -1,0 +1,19 @@
+name: unitcostlab-overseas-pain-to-sourcing-brief
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - sourcing
+    - sampling
+    - localization
+    - remote
+    - unitcostlab
+about:
+  title: "UnitCostLab: Overseas Buyer Feedback To Sample Requirement"
+  description: "Check measurable sample tolerances against independent local requests. Flag conflicting feedback, licensing restrictions and scheduled restocks before commissioning a run."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/overseas-pain-to-sourcing-brief

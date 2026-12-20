@@ -1,0 +1,19 @@
+name: unitcostlab-outdoor-event-weather-guard
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: tools
+  tags:
+    - weather
+    - nws
+    - events
+    - remote
+    - unitcostlab
+about:
+  title: "UnitCostLab: Venue Weather Alert Overlap"
+  description: "Check current US NWS notices against admission, clearance, event and departure times. Find a delay within venue hours for review only. No safety clearance."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/outdoor-event-weather-guard

@@ -1,0 +1,19 @@
+name: unitcostlab-tutorial-faq-gap-falsifier
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: tools
+  tags:
+    - faq
+    - support
+    - parts
+    - remote
+    - unitcostlab
+about:
+  title: "UnitCostLab: Challenge Tutorial, FAQ and Spare Part Gaps"
+  description: "Choose whether to reuse, repair, translate or commission a guide. Compare tickets and help center HTML to an independent procedure, or review FAQ and part candidates. Web discovery only finds leads."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/tutorial-faq-gap-falsifier
