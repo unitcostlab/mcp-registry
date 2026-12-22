@@ -1,0 +1,17 @@
+name: unitcostlab-wallet-unlimited-approval-dormant-proxy-exposure
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: finance
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Wallet Dormant Unlimited-Approval Blast-Radius Audit | UnitCostLab"
+  description: "Wallet balances × ERC-20 approvals × proxy & hack cross-check + Revoke queue — $0.45/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/wallet-unlimited-approval-dormant-proxy-exposure

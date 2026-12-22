@@ -1,0 +1,17 @@
+name: unitcostlab-cross-border-sku-bid-ceiling
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Cross-Border SKU Max-FOB Bid Ceiling & Freight Cliff | UnitCostLab"
+  description: "Pack-normalized retail benchmark × US tariffs × exact max FOB bid & freight cliff — $0.60/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/cross-border-sku-bid-ceiling

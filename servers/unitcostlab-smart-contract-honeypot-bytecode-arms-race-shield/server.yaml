@@ -1,0 +1,17 @@
+name: unitcostlab-smart-contract-honeypot-bytecode-arms-race-shield
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: finance
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Smart-Contract Honeypot & Dynamic Tax Trap Shield | UnitCostLab"
+  description: "DEX non-insider sell ratio × bytecode security × live sell simulation veto — $0.45/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/smart-contract-honeypot-bytecode-arms-race-shield

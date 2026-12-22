@@ -1,0 +1,17 @@
+name: unitcostlab-dental-medspa-clinic-rollup-patient-retention-diligence
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Clinic & MedSpa Roll-Up Key-Doctor Churn Risk Audit | UnitCostLab"
+  description: "Patient review doctor concentration × organic keyword mix × PE earn-out veto — $0.45/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/dental-medspa-clinic-rollup-patient-retention-diligence

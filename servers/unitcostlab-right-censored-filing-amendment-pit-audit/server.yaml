@@ -1,0 +1,17 @@
+name: unitcostlab-right-censored-filing-amendment-pit-audit
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: finance
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "SEC Late-Filing & Restatement PIT Audit | UnitCostLab"
+  description: "SEC NT 10-K/Q × 10-K/A restatements × Item 4.01/4.02 auditor & non-reliance veto — $0.50/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/right-censored-filing-amendment-pit-audit

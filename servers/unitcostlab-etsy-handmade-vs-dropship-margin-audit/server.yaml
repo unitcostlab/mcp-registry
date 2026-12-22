@@ -1,0 +1,17 @@
+name: unitcostlab-etsy-handmade-vs-dropship-margin-audit
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Etsy Handmade vs AliExpress/Temu Dropship Audit | UnitCostLab"
+  description: "Unit-aligned Etsy vs AliExpress, Temu, 1688 & Amazon dropship clone audit — $0.40/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/etsy-handmade-vs-dropship-margin-audit

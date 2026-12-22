@@ -1,0 +1,17 @@
+name: unitcostlab-us-domestic-factory-nearshore-audit
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "US Domestic Manufacturer & Nearshoring Verification | UnitCostLab"
+  description: "Thomasnet × USPS CMRA × US import bills × USASpending Made-in-USA audit — $0.85/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/us-domestic-factory-nearshore-audit

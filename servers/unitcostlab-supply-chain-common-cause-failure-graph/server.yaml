@@ -1,0 +1,17 @@
+name: unitcostlab-supply-chain-common-cause-failure-graph
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Supply Chain Common-Cause Failure & Ownership Graph Audit | UnitCostLab"
+  description: "GLEIF parent graph × customs × sanctions × Tarjan min-cut & Leontief — $0.95/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/supply-chain-common-cause-failure-graph

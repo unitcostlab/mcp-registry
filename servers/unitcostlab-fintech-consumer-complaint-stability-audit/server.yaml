@@ -1,0 +1,17 @@
+name: unitcostlab-fintech-consumer-complaint-stability-audit
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: finance
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Fintech CFPB Complaint Stability & Enforcement Audit | UnitCostLab"
+  description: "Official CFPB complaints CUSUM × federal enforcement × Trustpilot & app reviews — $0.55/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/fintech-consumer-complaint-stability-audit

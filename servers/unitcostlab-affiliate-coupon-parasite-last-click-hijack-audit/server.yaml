@@ -1,0 +1,17 @@
+name: unitcostlab-affiliate-coupon-parasite-last-click-hijack-audit
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: marketing
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Affiliate Coupon-Extension Last-Click Hijack Audit | UnitCostLab"
+  description: "Brand promo-code SERP audit × anchor profile × leaked creator code veto — $0.35/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/affiliate-coupon-parasite-last-click-hijack-audit

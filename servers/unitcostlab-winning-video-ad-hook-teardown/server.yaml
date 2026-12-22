@@ -1,0 +1,17 @@
+name: unitcostlab-winning-video-ad-hook-teardown
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: finance
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Winning Video Ad Library & 3-Second Hook Teardown | UnitCostLab"
+  description: "Longest-running Meta/TikTok ads × real spoken video hook teardown (capped <=3) — $0.50/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/winning-video-ad-hook-teardown

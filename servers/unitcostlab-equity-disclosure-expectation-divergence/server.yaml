@@ -1,0 +1,17 @@
+name: unitcostlab-equity-disclosure-expectation-divergence
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: finance
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Point-in-Time Equity Disclosure vs Expectations Audit | UnitCostLab"
+  description: "Strict PIT Form 4, 13D & Congress disclosures vs Street expectations — $0.99/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/equity-disclosure-expectation-divergence

@@ -1,0 +1,17 @@
+name: unitcostlab-clinical-trial-endpoint-amendment-drift-forensics
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Biotech Clinical Endpoint-Switching Forensics | UnitCostLab"
+  description: "ClinicalTrials v2 endpoint-drift × Holm-Bonferroni multiplicity × Form 4 insider sales — $0.85/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/clinical-trial-endpoint-amendment-drift-forensics

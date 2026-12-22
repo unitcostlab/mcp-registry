@@ -1,0 +1,17 @@
+name: unitcostlab-broken-backlink-404-equity-reclamation-harvester
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: finance
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Broken Backlink 404 Equity Reclamation & 301 Harvester | UnitCostLab"
+  description: "High-DR broken backlinks × live 404 status probe × Soft-404 veto & 301 rules — $0.25/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/broken-backlink-404-equity-reclamation-harvester

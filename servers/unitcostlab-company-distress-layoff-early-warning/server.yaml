@@ -1,0 +1,17 @@
+name: unitcostlab-company-distress-layoff-early-warning
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: finance
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Company Operational Distress & Layoff Early-Warning Radar | UnitCostLab"
+  description: "ATS × LinkedIn × Indeed × traffic × SEC 8-K 2.05 with Holm-Bonferroni FWER — $0.79/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/company-distress-layoff-early-warning

@@ -1,0 +1,17 @@
+name: unitcostlab-creator-ip-funnel-conservation-audit
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: marketing
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Creator IP Funnel Conservation & Platform Moat Audit | UnitCostLab"
+  description: "Social profiles × Patreon × Substack × web with Hill moat & Manski bounds — $0.50/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/creator-ip-funnel-conservation-audit

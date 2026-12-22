@@ -1,0 +1,17 @@
+name: unitcostlab-prediction-market-convex-arb-depth
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: finance
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Prediction Market Convex Arbitrage & CLOB Depth Audit | UnitCostLab"
+  description: "Polymarket CLOB × Kalshi markets × UMA disputes & net Dutch-book audit — $0.75/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/prediction-market-convex-arb-depth

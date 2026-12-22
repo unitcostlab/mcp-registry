@@ -1,0 +1,17 @@
+name: unitcostlab-perp-liquidation-cascade-fragility-radar
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: finance
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Perpetual Liquidation Cascade & Market Fragility Radar | UnitCostLab"
+  description: "Perp orderbook depth × funding CUSUM × liquidation slowing-down & venue HHI — $0.85/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/perp-liquidation-cascade-fragility-radar

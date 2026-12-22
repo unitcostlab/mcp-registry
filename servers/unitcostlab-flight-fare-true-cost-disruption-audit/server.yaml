@@ -1,0 +1,17 @@
+name: unitcostlab-flight-fare-true-cost-disruption-audit
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: marketing
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Flight True All-In Fare, Price Advice & FAA Disruption | UnitCostLab"
+  description: "Dual-source airfare, bag-safe total, calendar savings, buy/wait & FAA delays — $0.35/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/flight-fare-true-cost-disruption-audit

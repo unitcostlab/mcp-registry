@@ -1,0 +1,17 @@
+name: unitcostlab-visual-image-reverse-factory-vs-reseller-cluster
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Visual Reverse-Search 1688 True Origin Factory Finder | UnitCostLab"
+  description: "Reverse visual search × 1688 factory/broker separation × customs cross-check — $0.45/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/visual-image-reverse-factory-vs-reseller-cluster

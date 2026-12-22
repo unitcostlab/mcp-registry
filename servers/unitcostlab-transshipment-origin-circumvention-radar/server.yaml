@@ -1,0 +1,17 @@
+name: unitcostlab-transshipment-origin-circumvention-radar
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: commerce
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Third-Country Transshipment & AD/CVD Radar | UnitCostLab"
+  description: "Dual-side customs HS6 tariff-shift × China origin share × US AD/CVD audit — $0.85/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/transshipment-origin-circumvention-radar

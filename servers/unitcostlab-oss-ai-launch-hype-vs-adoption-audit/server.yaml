@@ -1,0 +1,17 @@
+name: unitcostlab-oss-ai-launch-hype-vs-adoption-audit
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: devops
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Open-Source & AI DevTool Hype vs Adoption Audit | UnitCostLab"
+  description: "GitHub releases & bus factor × npm/PyPI downloads × OSV CVEs × HN/SO — $0.45/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/oss-ai-launch-hype-vs-adoption-audit

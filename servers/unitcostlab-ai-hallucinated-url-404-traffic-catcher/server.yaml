@@ -1,0 +1,17 @@
+name: unitcostlab-ai-hallucinated-url-404-traffic-catcher
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: devops
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "LLM Hallucinated-URL 404 Traffic Catcher & Route Recovery | UnitCostLab"
+  description: "ChatGPT & Gemini URL extraction × live 404 probe × honest disclosure gate — $0.25/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/ai-hallucinated-url-404-traffic-catcher

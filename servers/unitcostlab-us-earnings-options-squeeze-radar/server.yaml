@@ -1,0 +1,17 @@
+name: unitcostlab-us-earnings-options-squeeze-radar
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: marketing
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "US Earnings Options Implied Move & Short Squeeze Radar | UnitCostLab"
+  description: "ATM straddle implied vs historical earnings move, short float & 13F radar — $0.79/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/us-earnings-options-squeeze-radar

@@ -1,0 +1,17 @@
+name: unitcostlab-xbrl-accrual-cashflow-revenue-quality-forensics
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: finance
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "SEC XBRL Accrual & Cash-Flow Forensics | UnitCostLab"
+  description: "SEC XBRL × financials Sloan accrual ratio, OCF divergence & DSO channel-stuffing audit — $0.55/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/xbrl-accrual-cashflow-revenue-quality-forensics

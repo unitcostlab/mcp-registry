@@ -1,0 +1,17 @@
+name: unitcostlab-dividend-trap-cashflow-conservation-audit
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: finance
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Dividend Trap & Cash-Flow Conservation Equity Audit | UnitCostLab"
+  description: "SEC XBRL FCF conservation × dividend history × Price decomposition & short — $0.75/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/dividend-trap-cashflow-conservation-audit

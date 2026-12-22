@@ -1,0 +1,17 @@
+name: unitcostlab-steam-game-launch-retention-audit
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: devops
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Steam Game Launch Revenue & Twitch Retention Audit | UnitCostLab"
+  description: "Live Steam CCU × Boxleiter paid revenue band × Twitch hype-to-CCU conversion — $0.45/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/steam-game-launch-retention-audit

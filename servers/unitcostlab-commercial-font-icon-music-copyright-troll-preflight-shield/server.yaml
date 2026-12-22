@@ -1,0 +1,17 @@
+name: unitcostlab-commercial-font-icon-music-copyright-troll-preflight-shield
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: devops
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Commercial Web-Font Copyright-Troll Exposure Preflight | UnitCostLab"
+  description: "Live webfont & styleguide audit × @font-face probe × SIL OFL replacement veto — $0.25/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/commercial-font-icon-music-copyright-troll-preflight-shield

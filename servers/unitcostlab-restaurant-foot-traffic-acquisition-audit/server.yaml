@@ -1,0 +1,17 @@
+name: unitcostlab-restaurant-foot-traffic-acquisition-audit
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Restaurant Foot-Traffic & Claimed Revenue Audit | UnitCostLab"
+  description: "Google Maps Popular Times × menu pricing × Yelp alerts × revenue audit — $0.55/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/restaurant-foot-traffic-acquisition-audit

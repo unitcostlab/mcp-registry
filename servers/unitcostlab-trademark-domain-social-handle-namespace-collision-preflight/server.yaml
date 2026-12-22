@@ -1,0 +1,17 @@
+name: unitcostlab-trademark-domain-social-handle-namespace-collision-preflight
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: devops
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "Brand Name Trademark, Domain & Package Collision Gate | UnitCostLab"
+  description: "RDAP × App Store × npm/PyPI × SERP hygiene & LLM prior collision veto — $0.50/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/trademark-domain-social-handle-namespace-collision-preflight

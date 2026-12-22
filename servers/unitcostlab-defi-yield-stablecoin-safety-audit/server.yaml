@@ -1,0 +1,17 @@
+name: unitcostlab-defi-yield-stablecoin-safety-audit
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: finance
+  tags:
+    - remote
+    - unitcostlab
+    - live-data
+about:
+  title: "DeFi Yield, Stablecoin Depeg & Exploit Safety Audit | UnitCostLab"
+  description: "Base vs reward APY, stablecoin depeg veto, exploit ledger & exit liquidity — $0.50/call."
+  icon: https://avatars.githubusercontent.com/u/185698102?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.unitcostlab.com/mcp/recipes/defi-yield-stablecoin-safety-audit
